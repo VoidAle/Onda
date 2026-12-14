@@ -3,7 +3,7 @@
 <p align="center">Un lettore musicale minimale e fluido, senza account. Per Windows, macOS e Linux.</p>
 <p align="center">
   <a href="https://github.com/VoidAle/Onda/releases/latest/download/Onda-Setup.exe"><b>Scarica per Windows</b></a> ·
-  <a href="https://github.com/VoidAle/Onda/releases/download/v0.7.0/Onda-macOS.dmg"><b>macOS</b></a> ·
+  <a href="https://github.com/VoidAle/Onda/releases/latest/download/Onda-macOS.dmg"><b>macOS</b></a> ·
   <a href="#linux"><b>Linux</b></a> ·
   <a href="https://github.com/VoidAle/Onda/releases/latest">Novità</a> ·
   <a href="https://discord.gg/SE4Q9gt3j">Segnala un bug</a>
@@ -18,7 +18,7 @@ Dalla **0.6.0** Onda è stata riscritta da zero: è più leggera, si apre prima,
 | Sistema | File | Stato |
 | --- | --- | --- |
 | Windows 10 e 11 (64 bit) | [Onda-Setup.exe](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Setup.exe) | Stabile |
-| macOS 10.15 o successivo (Apple Silicon e Intel) | [Onda-macOS.dmg](https://github.com/VoidAle/Onda/releases/download/v0.7.0/Onda-macOS.dmg) | Sperimentale |
+| macOS 10.15 o successivo (Apple Silicon e Intel) | [Onda-macOS.dmg](https://github.com/VoidAle/Onda/releases/latest/download/Onda-macOS.dmg) | Sperimentale |
 | Linux 64 bit (Ubuntu 22.04+, Debian 12+, Fedora…) | [.deb](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.deb) · [.rpm](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.rpm) · [AppImage](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.AppImage) | Sperimentale |
 
 **Sperimentale** significa che la versione per quel sistema viene compilata e avviata in automatico a ogni release, ma non è ancora stata usata a lungo su computer veri. Se qualcosa non va, [scrivimi su Discord](#segnalare-un-bug): mi aiuti a renderla stabile.
@@ -45,7 +45,7 @@ Onda non è firmata digitalmente, perché la firma richiede un certificato a pag
 
 > Versione sperimentale.
 
-1. Scarica **[Onda-macOS.dmg](https://github.com/VoidAle/Onda/releases/download/v0.7.0/Onda-macOS.dmg)**, aprilo e trascina **Onda** nella cartella **Applicazioni**.
+1. Scarica **[Onda-macOS.dmg](https://github.com/VoidAle/Onda/releases/latest/download/Onda-macOS.dmg)**, aprilo e trascina **Onda** nella cartella **Applicazioni**.
 2. Apri Onda dalla cartella Applicazioni. Al primo avvio macOS dice che non può verificare lo sviluppatore, perché Onda non è registrata presso Apple (serve un abbonamento a pagamento). Per aprirla:
    - **macOS 15 Sequoia o successivo:** chiudi l'avviso, poi vai in *Impostazioni di Sistema → Privacy e sicurezza*, scorri in basso e premi **Apri comunque** accanto a Onda. Conferma con la password.
    - **macOS 14 o precedente:** tasto destro (o Ctrl+clic) su Onda → **Apri** → **Apri**.
@@ -152,7 +152,7 @@ Questo repository distribuisce **il programma e la documentazione**: il codice s
 
 **Onda** is a minimal, fluid music player for **Windows, macOS and Linux**, with no account. It plays the YouTube Music catalogue, SoundCloud and your own audio files. Version 0.6.0 is a full rewrite: lighter, faster to open and quicker to start playback.
 
-**Download:** [Windows (Onda-Setup.exe)](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Setup.exe) · [macOS (Onda-macOS.dmg)](https://github.com/VoidAle/Onda/releases/download/v0.7.0/Onda-macOS.dmg) · Linux [.deb](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.deb) / [.rpm](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.rpm) / [AppImage](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.AppImage). The macOS and Linux builds are **experimental**: they are built and launched automatically for each release, but have not yet seen much real-world use.
+**Download:** [Windows (Onda-Setup.exe)](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Setup.exe) · [macOS (Onda-macOS.dmg)](https://github.com/VoidAle/Onda/releases/latest/download/Onda-macOS.dmg) · Linux [.deb](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.deb) / [.rpm](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.rpm) / [AppImage](https://github.com/VoidAle/Onda/releases/latest/download/Onda-Linux.AppImage). The macOS and Linux builds are **experimental**: they are built and launched automatically for each release, but have not yet seen much real-world use.
 
 - **Windows 10/11 (64-bit):** run Onda-Setup.exe. It installs for your user only (no admin rights). If you had Onda 0.2.x, the installer removes it and the new Onda imports your playlists, favorites, history, trims and downloads on first launch; the old data in `%LOCALAPPDATA%\OndaPlayer` is left untouched. Onda is not code-signed: on SmartScreen choose *More info → Run anyway*; if an app control policy blocks it, right-click the file → *Properties* → *Unblock* before opening.
 - **macOS 10.15+ (Apple Silicon and Intel):** drag Onda to Applications. Onda is not notarized: on macOS 15+ open it once, then go to *System Settings → Privacy & Security → Open Anyway*; on older versions right-click → *Open*. If macOS says the app is damaged, run `xattr -dr com.apple.quarantine /Applications/Onda.app`.
