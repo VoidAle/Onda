@@ -31,7 +31,7 @@ Serve sempre una connessione Internet, tranne per i brani scaricati e per i tuoi
 2. Segui la procedura. Onda si installa solo per il tuo utente, senza permessi di amministratore, e compare nel menu Start e sul Desktop.
 3. Per disinstallarla: *Impostazioni → App → App installate → Onda → Disinstalla*.
 
-**Se avevi Onda 0.2.x:** installa la 0.6.0 come una versione nuova. L'installazione rimuove da sola la vecchia Onda, così non ne restano due. Al primo avvio la nuova Onda importa playlist, preferiti, recenti, tagli dei brani, cronologia d'ascolto e brani scaricati. I dati della versione precedente in `%LOCALAPPDATA%\OndaPlayer` non vengono modificati né cancellati. La vecchia Onda non propone questo aggiornamento da sola: va scaricato una volta da qui.
+**Se avevi Onda 0.2.x:** installa questa come una versione nuova. L'installazione rimuove da sola la vecchia Onda, così non ne restano due. Al primo avvio la nuova Onda importa playlist, preferiti, recenti, tagli dei brani, cronologia d'ascolto e brani scaricati. I dati della versione precedente in `%LOCALAPPDATA%\OndaPlayer` non vengono modificati né cancellati. La vecchia Onda non propone questo aggiornamento da sola: va scaricato una volta da qui.
 
 ### Windows blocca il file?
 
@@ -88,7 +88,9 @@ Con .deb e .rpm Onda compare nel menu delle applicazioni. Per disinstallarla: `s
 
 ## Aggiornare
 
-Onda 0.6 non si aggiorna ancora da sola. Quando esce una versione nuova, la trovi nella pagina [Novità](https://github.com/VoidAle/Onda/releases/latest) e nel [server Discord](https://discord.gg/SE4Q9gt3j). Scarica il file per il tuo sistema e installalo sopra quello che hai: playlist, preferiti e impostazioni restano al loro posto.
+Dalla **0.7.0** Onda si aggiorna da sola: controlla le nuove versioni all'avvio e ogni 6 ore, le scarica in sottofondo e le installa quando esci. Puoi anche premere *Riavvia e aggiorna*, o disattivare il controllo nelle Impostazioni. Funziona su Windows e con l'AppImage su Linux. Su macOS e con i pacchetti .deb e .rpm Onda ti avvisa e apre la pagina della nuova versione.
+
+Se hai la 0.6.0, scarica il file per il tuo sistema e installalo sopra: playlist, preferiti e impostazioni restano al loro posto.
 
 ## Cosa fa
 
@@ -96,7 +98,8 @@ Onda 0.6 non si aggiorna ancora da sola. Quando esce una versione nuova, la trov
 - **Incolla un link** nella ricerca: un brano, un album o una playlist di YouTube o YouTube Music, un brano o un set di SoundCloud, una playlist, un album o un brano di Spotify. Onda lo apre: puoi riprodurlo subito o salvarlo come playlist.
 - **Ascolta** con coda, *Riproduci dopo*, casuale, ripetizione e autoplay. Quando la musica finisce, Onda continua con brani simili. Da ogni brano può partire una radio.
 - **Vista di ascolto** a tutta finestra, con copertina grande e testo sincronizzato quando disponibile. Un clic su una riga porta la canzone a quel punto.
-- **Per te**: al primo avvio un breve questionario (lingua, tema, generi, artisti e brani preferiti) crea la playlist *Per te*. La Home propone brani e artisti da scoprire. Puoi chiedere di non consigliare più un brano o un artista.
+- **Home** costruita sui tuoi ascolti: mix del giorno e della settimana, mix e radio dei tuoi artisti, raccolte per momento, genere e decennio, album, nuove uscite e artisti da scoprire. In cima c'è il mix di adesso, che continua senza fine. I consigli si calcolano sul tuo computer.
+- **Gusti**: al primo avvio un breve questionario (lingua, tema, generi, artisti e brani preferiti). Puoi chiedere di non consigliare più un brano o un artista.
 - **Playlist**: crea, riordina trascinando, cerca all'interno, seleziona più brani insieme, rimuovi i duplicati, scegli una copertina. Puoi condividerle come file `.onda`.
 - **Importa** playlist da link di YouTube, YouTube Music, SoundCloud e Spotify (pubbliche, senza account), o da file `.onda`, CSV (anche da Exportify), TXT con righe `Artista - Titolo`, XML (iTunes/XSPF) e M3U. I brani non trovati vengono elencati.
 - **Ascolto offline**: scarica brani o intere playlist e riproducili senza Internet.
@@ -106,12 +109,14 @@ Onda 0.6 non si aggiorna ancora da sola. Quando esce una versione nuova, la trov
 - **In sottofondo**: icona nell'area di notifica con i comandi, musica che continua quando chiudi la finestra, avvio all'accesso al computer, se lo vuoi.
 - **Wrapped**: minuti ascoltati, brani e artisti più ascoltati per mese, anno o da sempre, con un'immagine verticale da condividere.
 - **Preferiti** e **Recenti**, timer di spegnimento, dissolvenza a inizio e fine brano, controlli multimediali della tastiera e di sistema, attività su Discord (disattivabile).
-- **Temi** Scuro, Chiaro, Nero (per schermi OLED) e Notte; opzione *Riduci animazioni*. Interfaccia in italiano e inglese (alcuni testi restano in italiano).
+- **Equalizzatore** a 5 bande, crossfade, volume uniforme tra i brani, velocità da 0,75× a 1,5×.
+- **Playlist intelligenti**, cartelle, note e tag sui brani, codici di condivisione (`ONDA1:…`).
+- **Aspetto**: icone a sinistra o menu in alto, vetro più o meno forte, secondo colore a scelta o preso dalla copertina in ascolto. Temi Scuro, Chiaro, Nero (per schermi OLED) e Notte; opzione *Riduci animazioni*. Interfaccia in italiano e inglese (alcuni testi restano in italiano).
 - **Backup e ripristino** di libreria, statistiche e impostazioni in una cartella, da *Impostazioni → Dati*.
 
 ### Ancora da portare dalla versione 0.2
 
-Queste funzioni della vecchia Onda non sono ancora nella 0.6.0: aggiornamento automatico, link `onda://` e codici di condivisione, tavolozza comandi (Ctrl+K), video nella vista di ascolto, *Trova da un file*, *Esporta file*, import diretto da Apple Music (il file XML esportato funziona) e i temi colorati. Arriveranno nelle prossime versioni.
+Link `onda://`, tavolozza comandi (Ctrl+K), video nella vista di ascolto, *Trova da un file*, *Esporta file* e import diretto da Apple Music (il file XML esportato funziona).
 
 ## Privacy
 
@@ -153,9 +158,9 @@ Questo repository distribuisce **il programma e la documentazione**: il codice s
 - **macOS 10.15+ (Apple Silicon and Intel):** drag Onda to Applications. Onda is not notarized: on macOS 15+ open it once, then go to *System Settings → Privacy & Security → Open Anyway*; on older versions right-click → *Open*. If macOS says the app is damaged, run `xattr -dr com.apple.quarantine /Applications/Onda.app`.
 - **Linux x86_64 with WebKitGTK 4.1** (Ubuntu 22.04+, Debian 12+, Fedora): `sudo apt install ./Onda-Linux.deb`, `sudo dnf install ./Onda-Linux.rpm`, or make the AppImage executable and run it (needs `libfuse2`).
 
-**Updates:** Onda 0.6 does not update itself yet. Download the new version from the [releases page](https://github.com/VoidAle/Onda/releases/latest) and install it over the old one; your data stays.
+**Updates:** since 0.7.0 Onda updates itself on Windows and with the Linux AppImage: it downloads new versions in the background and installs them when you quit. On macOS and with .deb/.rpm it opens the release page. From 0.6.0, download the new version and install it over the old one; your data stays.
 
-**Features:** live search of YouTube Music and SoundCloud, paste a YouTube/SoundCloud/Spotify link to open it, queue, shuffle, repeat, autoplay and radio, full-window listening view with synced lyrics, a first-run taste quiz that builds a *For you* playlist, playlists with drag-and-drop reordering, multi-select, de-duplication, custom covers and `.onda` file sharing, playlist import from links and CSV/TXT/XML/M3U files, offline downloads, your own audio files, per-track start/end trimming, a floating mini player with lyrics (Ctrl+M), tray icon and background playback, Wrapped listening stats with a shareable image, sleep timer, fades, media keys, optional Discord activity, four themes and an Italian/English interface.
+**Features:** live search of YouTube Music and SoundCloud, paste a YouTube/SoundCloud/Spotify link to open it, queue, shuffle, repeat, autoplay and radio, full-window listening view with synced lyrics, a Home built from your listening (daily and weekly mixes, artist mixes and radios, moods, genres, decades, albums, new releases), two layouts, an equalizer, smart playlists, playlists with drag-and-drop reordering, multi-select, de-duplication, custom covers and `.onda` file sharing, playlist import from links and CSV/TXT/XML/M3U files, offline downloads, your own audio files, per-track start/end trimming, a floating mini player with lyrics (Ctrl+M), tray icon and background playback, Wrapped listening stats with a shareable image, sleep timer, fades, media keys, optional Discord activity, four themes and an Italian/English interface.
 
 **Privacy:** no account, no telemetry. Your library and settings stay on your computer. Searches, playback and lyrics go only to the respective services (YouTube Music, SoundCloud, LRCLIB).
 
