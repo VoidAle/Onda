@@ -6,7 +6,7 @@ Onda 0.8.0 ha una Home tutta nuova, piena di mix fatti sui tuoi ascolti, e un as
 
 | Sistema | File |
 | --- | --- |
-| Windows 10/11 (64 bit) | **Onda-Setup.exe** (oppure **Onda-Windows.exe**, versione portatile senza installazione) |
+| Windows 10/11 (64 bit) | **Onda-Setup.exe** |
 | macOS 10.15+ (Apple Silicon e Intel) — sperimentale | **Onda-macOS.dmg** |
 | Linux 64 bit — sperimentale | **Onda-Linux.deb** (Ubuntu, Debian, Mint) · **Onda-Linux.rpm** (Fedora) · **Onda-Linux.AppImage** (tutte) |
 
