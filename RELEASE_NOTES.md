@@ -1,6 +1,6 @@
-# Onda 0.8.0
+# Onda 0.9.0
 
-Onda 0.8.0 ha una Home tutta nuova, piena di mix fatti sui tuoi ascolti, e un aspetto che puoi cambiare.
+Onda 0.9.0 fa ripartire i brani di YouTube, che non si sentivano più, e rende l'app più veloce.
 
 **Scarica**
 
@@ -12,24 +12,19 @@ Onda 0.8.0 ha una Home tutta nuova, piena di mix fatti sui tuoi ascolti, e un as
 
 Le istruzioni per ogni sistema sono nel [README](https://github.com/VoidAle/Onda#readme). Se qualcosa non va, scrivimi su [Discord](https://discord.gg/SE4Q9gt3j).
 
-**Se hai già Onda 0.7.0** su Windows o con l'AppImage, si aggiorna da sola quando la chiudi. Negli altri casi installa sopra la versione nuova. Libreria, statistiche e download restano.
-
-## Novità
-
-- **Home nuova**: mix del giorno e della settimana, mix e radio dei tuoi artisti, «Il meglio di», raccolte per momento (Festa, Relax, Gaming, Amore…), genere e decennio, album, nuove uscite, artisti da scoprire. Gli scaffali che apri più spesso salgono.
-- **Il mix di adesso** in cima alla Home: ogni barra è un brano. Arrivati in fondo ne entrano di nuovi, senza fine.
-- **Mix più lunghi e più veloci**: 100 brani, poi continuano. Si preparano in sottofondo, così molti sono già pronti quando li apri.
-- **Consigli migliorati**: contano i tuoi ascolti recenti, i brani finiti e quelli saltati. Due salti di fila e la coda cambia strada. Tutto calcolato sul tuo computer.
-- **Due disposizioni**: icone a sinistra o menu in alto (*Impostazioni › Aspetto*).
-- **Vetro e colore**: intensità del vetro a scelta, secondo colore fisso o preso dalla copertina in ascolto. La barra del lettore si stringe mentre scorri.
-- **Libreria** in una pagina sola, con filtri, cartelle e ricerca.
+**Se hai già Onda 0.7.0 o 0.8.0** su Windows o con l'AppImage, si aggiorna da sola quando la chiudi. Negli altri casi installa sopra la versione nuova. Libreria, statistiche e download restano.
 
 ## Correzioni
 
-- Il ripristino di un backup recupera anche le statistiche.
-- Con l'equalizzatore attivo, i brani con indirizzo scaduto ripartono.
-- Si possono scaricare i brani con limite di età su YouTube (dalla copia su SoundCloud).
-- I brani SoundCloud tolti dalla cache si riascoltano senza riavviare.
-- Nel Wrapped i caricamenti «Artista - Titolo» contano per l'artista giusto.
+- **Brani che non partivano** («Failed to load because no supported source»): YouTube ha cambiato il modo in cui distribuisce l'audio e blocca i vecchi indirizzi dopo circa un minuto di musica. Onda ora usa un altro flusso, con la stessa qualità, e i brani si sentono dall'inizio alla fine.
+- **Download da YouTube**: usano lo stesso flusso nuovo, quindi i brani si scaricano interi.
+- **Dissolvenza**: un brano scelto da te parte subito a volume pieno. L'entrata graduale resta nei passaggi automatici.
+
+## Miglioramenti
+
+- **Salti immediati**: ogni brano viene preparato per intero, così puoi spostarti in qualsiasi punto senza attese. I due successivi in coda si preparano in anticipo. Un brano non ancora pronto può impiegare qualche secondo a partire.
+- **Riascolto più rapido**: gli ultimi 80 brani ascoltati o preparati restano pronti sul computer.
+- **Pagine di artisti e album** già visitate: si riaprono subito e si aggiornano in sottofondo.
+- **Avvio più leggero**: la Home si prepara con calma, senza rallentare il primo brano o la prima ricerca.
 
 Onda non è firmata digitalmente. Nessun account, nessuna registrazione, dati solo sul tuo computer. Verifica i download con `SHA256SUMS.txt`.
